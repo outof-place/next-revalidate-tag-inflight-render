@@ -1,0 +1,10 @@
+next 16.6.0-canary.26  variant=canary  cacheComponents=false  mode=RACE (2nd revalidate while render held)
+initial GET          : v1 (x-nextjs-cache: HIT) (prerendered at version 1)
+render started, data source saw version 2
+revalidateTag #2 sent while the render is held
+held GET finished    : v2 (x-nextjs-cache: MISS)
+GET after release #1 : v2 (x-nextjs-cache: HIT)
+GET after release #2 : v2 (x-nextjs-cache: HIT)
+GET after release #3 : v2 (x-nextjs-cache: HIT)
+served versions      : 2,2,2
+VERDICT: REPRODUCED

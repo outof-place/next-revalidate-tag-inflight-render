@@ -1,0 +1,10 @@
+next 16.6.0-canary.26  variant=canary  cacheComponents=true  mode=CONTROL (2nd revalidate after release)
+initial GET          : v1 (x-nextjs-cache: HIT) (prerendered at version 1)
+render started, data source saw version 2
+held GET finished    : v2 (x-nextjs-cache: MISS)
+revalidateTag #2 sent after the gate was released
+GET after release #1 : v3 (x-nextjs-cache: MISS)
+GET after release #2 : v3 (x-nextjs-cache: HIT)
+GET after release #3 : v3 (x-nextjs-cache: HIT)
+served versions      : 3,3,3
+VERDICT: CONTROL PASSES (version 3 served)

@@ -1,0 +1,11 @@
+node_modules/
+.next/
+stable/app/
+canary/app/
+stable/next.config.mjs
+canary/next.config.mjs
+stable/data.json
+canary/data.json
+logs/ALL_DONE
+*.install.log
+npm-install.log

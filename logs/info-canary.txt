@@ -1,0 +1,20 @@
+
+Operating System:
+  Platform: darwin
+  Arch: arm64
+  Version: Darwin Kernel Version 27.3.0: Mon Nov  9 23:52:39 PST 2026; root:xnu-13432.60.70.0.3~25/RELEASE_ARM64_T6041
+  Available memory (MB): 49152
+  Available CPU cores: 16
+Binaries:
+  Node: 26.13.0
+  npm: 11.20.0
+  Yarn: N/A
+  pnpm: 12.3.1
+Relevant Packages:
+  next: 16.6.0-canary.26 // Latest available version is detected (16.6.0-canary.26).
+  eslint-config-next: N/A
+  react: 19.2.0
+  react-dom: 19.2.0
+  typescript: N/A
+Next.js Config:
+  output: N/A

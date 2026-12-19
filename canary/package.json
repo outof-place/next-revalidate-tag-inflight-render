@@ -1,0 +1,10 @@
+{
+  "name": "next-tag-race-repro-canary",
+  "private": true,
+  "version": "0.0.0",
+  "dependencies": {
+    "next": "16.6.0-canary.26",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  }
+}
